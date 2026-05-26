@@ -160,6 +160,36 @@ body {
   padding: 24px 0;
 }
 
+.smart-car-stack {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.smart-car-stack img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* top image: car validation photo */
+.smart-car-stack img:first-child {
+  height: 220px;
+}
+
+/* bottom image: lane overlay */
+.smart-car-stack img:last-child {
+  height: 140px;
+}
+
+/* hover effect */
+.project-card:hover .smart-car-stack img {
+  transform: scale(1.02);
+}
+
 @media (max-width: 640px) {
   .hero h1 {
     font-size: 2.2rem;

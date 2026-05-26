@@ -1,66 +1,97 @@
 # Joshua Oliveira — Engineering Portfolio
 
-I am a Computer Engineering student with hands-on experience in analog circuit design, digital systems, and embedded programming. This portfolio highlights selected projects demonstrating system-level engineering across multiple domains.
+Computer Engineering student graduating May 2026 with hands-on experience designing and integrating embedded, autonomous, and hardware systems. My work spans hardware and software, including real-time control systems, computer vision pipelines, FPGA design, analog circuits, and embedded platforms.
+
+This portfolio highlights selected projects demonstrating system-level engineering across autonomy, embedded systems, and low-level hardware development.
 
 ---
 
 ## 🔥 Featured Projects
 
-### 🔹 Discrete Op-Amp Design (Flagship Project)
-Design and implementation of a full discrete operational amplifier including biasing, differential stage, gain stages, and frequency compensation.
+### 🔹 Smart Car Autonomous System
+
+Autonomous vehicle platform integrating perception, control, and real-time system logic for lane following. The project utilized NVIDIA Jetson-based perception, embedded communication interfaces, and real-world validation testing.
+
+**Technologies:** Computer Vision • Embedded Systems • Control Systems • C/C++ • Python • Jetson
+
+[View Project](https://github.com/JRaptor11/smart-car-autonomous-platform)
+
+---
+
+### 🔹 Automated Stock Trading Bot
+
+Real-time automated trading system incorporating market-data streaming, trade execution logic, deployment infrastructure, monitoring, and reliability features.
+
+**Technologies:** Python • FastAPI • APIs • Multithreading • Real-Time Systems
+
+[View Project](https://github.com/JRaptor11/Stock-Trader)
+
+---
+
+### 🔹 Discrete Op-Amp Design
+
+Designed and built a transistor-level operational amplifier including differential input stage, gain stages, current biasing, and frequency compensation.
+
+**Technologies:** Analog Design • BJT • Frequency Compensation
 
 [View Project](https://github.com/JRaptor11/discrete-opamp-design)
 
 ---
 
 ### 🔹 FPGA Traffic Light Controller
-Finite State Machine (FSM) design implemented in VHDL on an FPGA with real-time control and simulation validation.
+
+Finite State Machine implementation in VHDL for real-time traffic signal control with timing validation and waveform analysis.
+
+**Technologies:** FPGA • VHDL • FSM Design
 
 [View Project](https://github.com/JRaptor11/fpga-traffic-light-controller)
 
 ---
 
 ### 🔹 ARM Assembly on Raspberry Pi
-Low-level ARM assembly program performing string processing with GPIO-based LED output on Raspberry Pi.
+
+Low-level ARM assembly program performing text processing with GPIO-based LED control on Raspberry Pi hardware.
+
+**Technologies:** ARM Assembly • GPIO • Embedded Programming
 
 [View Project](https://github.com/JRaptor11/arm-assembly-raspberry-pi)
 
 ---
 
-## ⚙️ Additional Projects
+### 🔹 Single-Cycle MIPS CPU in VHDL
 
-### 🔹 Multi-Stage BJT Amplifier
-Two-stage transistor amplifier achieving high voltage gain with impedance matching.
+Software-based CPU simulation modeling instruction execution, memory handling, and low-level control behavior based on computer architecture concepts.
 
-[View Project](https://github.com/JRaptor11/multi-stage-bjt-amplifier)
+**Technologies:** Computer Architecture • MIPS • Simulation • Low-Level Systems
 
----
-
-### 🔹 Regulated Power Supply Design
-AC-to-DC power supply with rectification, filtering, and Zener diode voltage regulation.
-
-[View Project](https://github.com/JRaptor11/regulated-power-supply-design)
+[View Project](https://github.com/JRaptor11/single-cycle-mips-cpu-vhdl)
 
 ---
 
-## 🧠 Technical Skills
+## ⚙️ Technical Skills
 
-- **Analog Design:** Op-Amps, BJT Amplifiers, Power Systems  
-- **Digital Systems:** FPGA, VHDL, FSM Design  
-- **Embedded Systems:** ARM Assembly, Raspberry Pi, GPIO  
-- **Analysis:** Frequency Response, Signal Processing, Circuit Validation  
+**Languages:** Python, C/C++, VHDL, MATLAB, Assembly
+
+**Systems:** Embedded Systems, Real-Time Systems, Hardware–Software Integration, System Architecture, Multithreading
+
+**Platforms & Tools:** NVIDIA Jetson, Raspberry Pi, Arduino, Linux, Git/GitHub, FastAPI, Vivado
+
+**Interfaces:** CAN, SPI, I2C, UART, USB
 
 ---
 
 ## 🎯 Focus Areas
 
-- Embedded Systems Engineering  
-- Hardware / Firmware Development  
-- Digital and Analog Circuit Design  
+* Embedded Systems Engineering
+* Autonomous Systems
+* Hardware–Software Integration
+* Real-Time Systems
+* Digital and Analog Design
 
 ---
 
 ## 📫 Contact
 
-- LinkedIn: www.linkedin.com/in/joshua-oliveira-computer-engineering  
-- Email: jolivei4@lion.lmu.edu
+LinkedIn: [www.linkedin.com/in/joshua-oliveira-computer-engineering](http://www.linkedin.com/in/joshua-oliveira-computer-engineering)
+
+Email: [jolivei4@lion.lmu.edu](mailto:jolivei4@lion.lmu.edu)
