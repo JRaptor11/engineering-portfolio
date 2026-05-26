@@ -177,12 +177,12 @@ body {
 
 /* top image: car validation photo */
 .smart-car-stack img:first-child {
-  height: 220px;
+  height: 180px;
 }
 
 /* bottom image: lane overlay */
 .smart-car-stack img:last-child {
-  height: 140px;
+  height: 160px;
 }
 
 /* hover effect */
